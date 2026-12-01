@@ -5,7 +5,7 @@
   --middleground: #efefef;
   --foreground: #171717;
   --accent: rgb(27, 189, 65);
-  ---accent-translucent: rgba(27, 189, 65, 0.25);
+  --accent-translucent: rgba(27, 189, 65, 0.25);
 }
 
 @theme inline {
