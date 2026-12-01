@@ -4,7 +4,8 @@
   --background: #dcdcdc;
   --middleground: #efefef;
   --foreground: #171717;
-  --accent: #1bbd41;
+  --accent: rgb(27, 189, 65);
+  ---accent-translucent: rgba(27, 189, 65, 0.25);
 }
 
 @theme inline {
@@ -53,8 +54,10 @@ section {
 footer {
   padding: 24;
   justify-content: center;
-  margin-bottom: 40;
+  padding-bottom: 68;
   background-color: var(--color-black);
+
+  border-top: 4px solid var(--accent-translucent);
 }
 
 h1 {
@@ -137,6 +140,10 @@ li {
 
 .mt-20 {
   margin-top: 20px;
+}
+
+.mt-16 {
+  margin-top: 16px;
 }
 
 .mt-12 {

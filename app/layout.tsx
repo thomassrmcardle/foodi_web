@@ -52,9 +52,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <div className="bg-main flex-1 flex flex-col w-full">
           {children}
         </div>
-        <footer className="mt-12 border-t pt-6">
+        <footer className="mt-12 pt-6">
 
-          <div className="flex-space-row">
+          <div className="flex-space-row mb-4">
             <div className="text-sm text-gray-500">Discover and share recipes with Cherub.</div>
             <div className="text-sm text-gray-500">Content & Media Copyright © Cherub {year}</div>
           </div>
@@ -63,7 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="nav-column">
               <h2>Navigation</h2>
               <div><a href="/">Download Cherub</a></div>
-              <div><a href="/">About Cherub</a></div>
+              <div><a href="/about">About Cherub</a></div>
             </div>
             <div className="nav-column">
               <h2>Our Policies</h2>

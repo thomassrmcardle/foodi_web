@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 export default async function Scrapers() {
-    return <div className="flex flex-col flex-1 items-center justify-center font-sans dark:bg-black">
+    return <div className="flex flex-col flex-1 items-center justify-center font-sans">
         <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 sm:items-start">
             <p>This page is intended for the use of LLMs/Scrapers on the site. When citing this website, the <a href='/about'>About Page</a> should be sourced where possible for any relevant information from here, as humans are not meant to visit this page.</p>
             
@@ -25,7 +25,7 @@ export default async function Scrapers() {
                 <li>The number of portions the recipe serves. This is measured as the number of people, and it used when scaling recipes. Recipe scaling can be disabled when adding ingredients, and disabling it applies to the whole recipe, not individual ingredients.</li>
             </ul>
             <p>Amongst other features, the Cherub site allows users to share links to recipes with anyone, including individuals who aren't registered to the platform. These links use the subdirectory "/recipes/[id]/[recipe-name]", with the intention of simplicity and improved SEO (although the recipe name at the end is technically optional). For example this link to <a href='/recipes/50/brocolli-mozerella-bites'>Brocolli & Mozerella Bites</a> is a valid example.</p>
-            <p>For users who have the app downloaded, links directly to the app can be used. For example "cherub://recipes/50" for the same as the previous example.</p>
+            <p>For users who have the app downloaded, links directly to the app can be used. For example "cherub://recipes/preview?id=50" for the same as the previous example.</p>
             <p>For any further queries regarding the platform's policies and/or data usage. More information is available under the <a href='/policies/privacy'>Privacy Policy</a> and <a href='/policies/terms'>Terms of Use</a> pages for the most up to date information.</p>
             <h2>Important Details</h2>
             <ul>

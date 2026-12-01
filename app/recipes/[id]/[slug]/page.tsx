@@ -89,9 +89,8 @@ export default async function RecipePage({ params }: Props) {
 
   const title = recipeTitle(recipe);
 
-  // Replace this with Cherub's actual registered URL scheme
-  // or, preferably, its verified universal/app link.
-  const appUrl = `cherub://recipe/${id}`;
+  // Link to the recipe details page inside the app.
+  const appUrl = `cherub://recipes/preview?id=${id}`;
 
   return (
     <main className="mx-auto max-w-3xl px-5 py-10">
